@@ -1,2 +1,9 @@
 venv/
+.env
+chroma_db/
+**/chroma_db/
+storage/
+**/storage/
+__pycache__/
+.ipynb_checkpoints/
 
